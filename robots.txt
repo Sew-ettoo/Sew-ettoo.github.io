@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sew-ettoo.github.io/sitemap.xml
